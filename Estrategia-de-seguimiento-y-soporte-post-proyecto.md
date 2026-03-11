@@ -1,0 +1,3 @@
+Para la estrategia de seguimiento, se le propone a QUIGON S.A.S un constante monitoreo y mantenimiento de la aplicación y sus recursos a través de herramientas de monitoreo competitivas en el mercado, que se ajusten a las necesidades informáticas y económicas del cliente.
+
+Se determina un canal de soporte de lunes a viernes de 8am a 5pm para validar todo incidente y solicitud que se presenten en la aplicación, Adicional, se crearán sesiones de seguimiento mensuales y grupos primarios cada 8 días para evaluar el comportamiento de la aplicación y el uso de la misma.
